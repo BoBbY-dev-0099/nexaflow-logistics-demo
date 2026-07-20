@@ -1,0 +1,6 @@
+.env
+*.pem
+*.key
+*.secret
+__pycache__/
+
